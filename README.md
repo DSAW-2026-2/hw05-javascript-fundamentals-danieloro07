@@ -1,5 +1,8 @@
 # HW05 — JavaScript Fundamentals
 
+Daniel Orozco Castaño
+Link desplegado: https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-danieloro07/
+
 **Week 5 · DSAW · Universidad de La Sabana**
 
 ## Objective
