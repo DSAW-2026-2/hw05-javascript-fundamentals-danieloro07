@@ -2,6 +2,8 @@
 
 **Week 5 · DSAW · Universidad de La Sabana**
 
+## Daniel Orozco Castaño
+Link desplegado: https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-danieloro07/
 ## Objective
 
 Add real interactivity to your project page using **vanilla JavaScript** — no libraries, no frameworks.
